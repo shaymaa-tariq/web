@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Create an Account – Shayma's Heritage</title>
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Shayma's Heritage</h1>
+
+        <img src="images/logo.png" alt="Shayma's Heritage logo " width="255" height="200">
+
+        <p><em>Handcrafted with Love — Straight from Palestine to the World</em></p>
+
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="product1.html">Embroidered Cushion</a> |
+            <a href="product2.html">Decorative Embroidered Wall Art</a> |
+            <a href="contact.html">Contact Us</a> |
+            <a href="register.html">Register</a>
+        </nav>
+
+    </header>
+
+    <hr>
+
+    <main>
+
+        <section>
+
+            <h2>Customer Registration</h2>
+
+            <p>
+                Create an account to shop our handmade Palestinian embroidery products,
+                track your orders, and receive updates about new traditional crafts.
+            </p>
+
+            <hr>
+
+            <form action="http://comp334.studentswebprojects.ritaj.ps/util/process.php" method="post">
+
+
+                <fieldset>
+
+                    <legend>Personal Information</legend>
+
+                    <p>
+                        <label for="first-name">First Name *</label><br>
+                        <input type="text" id="first-name" name="first_name" placeholder="Example: Shaymaa" required>
+                    </p>
+
+                    <p>
+                        <label for="last-name">Last Name *</label><br>
+                        <input type="text" id="last-name" name="last_name" placeholder="Example: Dar Mousa" required>
+                    </p>
+
+                    <p>
+                        <label for="reg-email">Email Address *</label><br>
+                        <input type="email" id="reg-email" name="email" placeholder="Example: shaymaa@example.com"
+                            required>
+                    </p>
+
+                    <p>
+                        <label for="reg-phone">Phone Number *</label><br>
+                        <input type="tel" id="reg-phone" name="phone" placeholder="Example: +970568686877" required>
+                    </p>
+
+                    <p>
+                        <label for="date-of-birth">Date of Birth</label><br>
+                        <input type="date" id="date-of-birth" name="date_of_birth">
+                    </p>
+
+                    <p>Gender:</p>
+
+                    <p>
+
+                        <input type="radio" id="gender-female" name="gender" value="female">
+                        <label for="gender-female">Female</label>
+
+                        &nbsp;&nbsp;
+
+                        <input type="radio" id="gender-male" name="gender" value="male">
+                        <label for="gender-male">Male</label>
+
+                    </p>
+
+                </fieldset>
+
+                <br>
+
+
+                <fieldset>
+
+                    <legend>Address</legend>
+
+                    <p>
+                        <label for="street-address">Street Address *</label><br>
+
+                        <textarea id="street-address" name="street_address" rows="3" cols="55"
+                            placeholder="Example: Qaryut Village, Main Street" required>
+</textarea>
+
+                    </p>
+
+                    <p>
+                        <label for="reg-city">City *</label><br>
+                        <input type="text" id="reg-city" name="city" placeholder="Example: Nablus" required>
+                    </p>
+
+                    <p>
+                        <label for="postal-code">Postal / ZIP Code *</label><br>
+
+                        <input type="text" id="postal-code" name="postal_code" placeholder="Example: 12345" required>
+
+                    </p>
+
+                    <p>
+                        <label for="country">Country *</label><br>
+
+                        <select id="country" name="country" required>
+
+                            <option value="">-- Select your country --</option>
+
+                            <option value="PS">Palestine</option>
+                            <option value="JO">Jordan</option>
+                            <option value="EG">Egypt</option>
+                            <option value="SA">Saudi Arabia</option>
+                            <option value="AE">United Arab Emirates</option>
+                            <option value="QA">Qatar</option>
+                            <option value="KW">Kuwait</option>
+                            <option value="OM">Oman</option>
+                            <option value="TR">Turkey</option>
+                            <option value="US">United States</option>
+                            <option value="GB">United Kingdom</option>
+                            <option value="CA">Canada</option>
+                            <option value="AU">Australia</option>
+                            <option value="DE">Germany</option>
+                            <option value="FR">France</option>
+                            <option value="IT">Italy</option>
+                            <option value="ES">Spain</option>
+                            <option value="JP">Japan</option>
+                            <option value="SG">Singapore</option>
+                            <option value="OTHER">Other</option>
+
+                        </select>
+
+                    </p>
+
+                </fieldset>
+
+                <br>
+
+
+                <fieldset>
+
+                    <legend>Account Information</legend>
+
+                    <p>
+                        <label for="username">Username *</label><br>
+
+                        <input type="text" id="username" name="username" placeholder="Example: shaymaa_tariq" required>
+
+                    </p>
+
+                    <p>
+                        <label for="password">Password *</label><br>
+
+                        <input type="password" id="password" name="password" placeholder="At least 8 characters"
+                            required>
+
+                    </p>
+
+                    <p>
+                        <label for="confirm-password">Confirm Password *</label><br>
+
+                        <input type="password" id="confirm-password" name="confirm_password"
+                            placeholder="Re-enter your password" required>
+
+                    </p>
+
+                </fieldset>
+
+                <br>
+
+
+                <fieldset>
+
+                    <legend>Marketing Information</legend>
+
+                    <p>
+
+                        <label for="referral">How did you hear about Shayma's Heritage?</label><br>
+
+                        <select id="referral" name="referral_source">
+
+                            <option value="">-- Select an option --</option>
+
+                            <option value="instagram">Instagram</option>
+
+                            <option value="facebook">Facebook</option>
+
+                            <option value="friend">Friend or Family Recommendation</option>
+
+                            <option value="google">Google Search</option>
+
+                            <option value="event">Cultural Event or Exhibition</option>
+
+                            <option value="news">News or Magazine Article</option>
+
+                            <option value="other">Other</option>
+
+                        </select>
+
+                    </p>
+
+                </fieldset>
+
+                <br>
+
+
+                <br>
+
+                <p>
+
+                    <input type="submit" value="Create My Account">
+
+                    <input type="reset" value="Reset Form">
+
+                </p>
+
+                <p>
+
+                    Already have an account?
+                    <a href="contact.html">Contact us</a>
+
+                </p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+
+        <p><strong>Shayma's Heritage Embroidery Boutique</strong></p>
+
+        <address>
+
+            Qaryut Village<br>
+            Nablus, Palestine<br><br>
+
+            Phone:
+            <a href="tel:+970568686877">+970568686877</a><br>
+
+            Email:
+            <a href="mailto:support@shaymasheritage.ps">
+                support@shaymasheritage.ps
+            </a>
+
+        </address>
+
+        <p>
+
+            <a href="contact.html">Contact Us</a> |
+            <a href="register.html">Register</a> |
+            © 2026 Shayma's Heritage
+
+        </p>
+
+        <p>
+
+            <small>
+
+                Page last updated: 4 May 2026 —
+                Student: Shaymaa Dar Mousa —
+                Course: COMP334
+
+            </small>
+
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
